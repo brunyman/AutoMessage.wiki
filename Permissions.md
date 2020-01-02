@@ -11,4 +11,4 @@ AutoMessage uses permissions to allow selective users or groups access to specif
 **automessage.commands.suffix** - Set a message lists suffix for all broadcasts.  
 **automessage.commands.broadcast** - Broadcast a message from a specific list.  
 **automessage.commands.list** - List all message lists or all messages in a specific list.  
-**automessage.receive.<message-list>** - Receive broadcasts from a list. Replace **<message-list>** with the name of the message list in your config.  
+**automessage.receive.message-list** - Receive broadcasts from a list. Replace **message-list** with the name of the message list in your config.  
