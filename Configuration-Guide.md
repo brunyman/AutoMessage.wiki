@@ -1,4 +1,4 @@
-AutoMessage features a fully dynamic configuration to allow customization of almost every aspect of the plugin. If you would prefer to use the in-game commands then you do not need to read this however many users prefer editing the file manually then reloading the config. Always verify that your YAML syntax is correct here!  
+AutoMessage features a fully dynamic configuration to allow customization of almost every aspect of the plugin. If you would prefer to use the in-game commands then you do not need to read this however many users prefer editing the file manually then reloading the config. Always verify that your YAML syntax is correct [here](http://ess.khhq.net/yaml/)!  
 
 ### Config:  
 https://github.com/brunyman/AutoMessage/blob/master/AutoMessage/src/config.yml
